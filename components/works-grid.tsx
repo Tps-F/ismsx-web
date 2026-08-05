@@ -36,8 +36,22 @@ function Popup({ work, onClose }: { work: Work; onClose: () => void }) {
           type="button"
           onClick={onClose}
           aria-label="閉じる"
-          className="absolute top-[27px] left-[44px] size-[60px] cursor-pointer rounded-full bg-[#FB7D7D] lg:left-[41px]"
-        />
+          className="group absolute top-[28px] left-[28px] flex size-[40px] cursor-pointer items-center justify-center rounded-full bg-[#FF3B30]"
+        >
+          <svg
+            aria-hidden
+            viewBox="0 0 20 20"
+            fill="none"
+            className="hidden size-[16px] text-canvas group-hover:block"
+          >
+            <path
+              d="M4 4L16 16M16 4L4 16"
+              stroke="currentColor"
+              strokeWidth={3}
+              strokeLinecap="round"
+            />
+          </svg>
+        </button>
         <div className="shrink-0 px-[44px] pt-[94px] font-jp font-medium text-black lg:px-[41px]">
           <h2 className="min-h-[50px] w-[490px] max-w-[calc(100%-190px)] text-cardtitle leading-card">
             {work.name}
@@ -55,7 +69,7 @@ function Popup({ work, onClose }: { work: Work; onClose: () => void }) {
           </div>
         )}
         <div className="mx-[41px] mt-[12px] hidden h-px shrink-0 bg-black lg:block" />
-        <div className="mx-[44px] mt-[60px] min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-[44px] lg:mx-[41px] lg:mt-[47px] lg:rounded-[15px]">
+        <div className="mx-[44px] mt-[60px] min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-[44px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:mx-[41px] lg:mt-[47px] lg:rounded-[15px]">
           {work.images.map((img) => (
             <img
               key={img}
