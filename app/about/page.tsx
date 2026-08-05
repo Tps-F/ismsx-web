@@ -12,6 +12,8 @@ function formatDate(date: string | null) {
   return date ? date.replace("-", "/") : null;
 }
 
+export const dynamic = "force-dynamic";
+
 export default function About() {
   return (
     <>
