@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@custom-variant hover (&:hover);
+@custom-variant group-hover (&:is(:where(.group):hover *));
+
+@theme {
+  --color-canvas: #fddec9;
+  --color-ink: #4d4d4d;
+  --color-about: #35a4bc;
+  --color-works: #909326;
+  --color-contact: #ef3352;
+  --color-nav-active: var(--color-canvas);
+
+  --spacing-column: 655px;
+  --spacing-grid: 1196px;
+
+  --font-display: "europa", var(--font-mplus2), sans-serif;
+  --font-body: "europa", var(--font-mplus2), sans-serif;
+  --font-jp: var(--font-mplus2), sans-serif;
+  --font-en: "europa", sans-serif;
+
+  --text-title: 60px;
+  --text-badge: 40px;
+  --text-nav: 32px;
+  --text-cardtitle: 25px;
+  --text-lead: 18px;
+  --text-body: 16px;
+  --text-tab: 15px;
+  --text-note: 15px;
+  --text-credit: 14px;
+
+  --leading-nav: 50px;
+  --leading-card: 50px;
+  --leading-prose: 30px;
+
+  --tracking-lead: 0.9px;
+  --tracking-body: 0.8px;
+  --tracking-credit: 0.7px;
+}
+
+html {
+  background-color: var(--color-canvas);
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-weight: 700;
+  -webkit-font-smoothing: antialiased;
+}
