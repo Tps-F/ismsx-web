@@ -13,7 +13,13 @@ const ITEMS: { key: PageKey; href: string; accent: string; bar: string }[] = [
   },
 ];
 
-export default function Nav({ current }: { current?: PageKey }) {
+export default function Nav({
+  current,
+  mono,
+}: {
+  current?: PageKey;
+  mono?: boolean;
+}) {
   return (
     <nav className="text-right text-nav leading-nav">
       {ITEMS.map(({ key, href, accent, bar }) => {
@@ -28,7 +34,9 @@ export default function Nav({ current }: { current?: PageKey }) {
                 />
               )}
               <span
-                className={`relative ${active ? "text-nav-active" : accent}`}
+                className={`relative ${
+                  active ? "text-nav-active" : mono ? "text-current" : accent
+                }`}
               >
                 {key}
               </span>

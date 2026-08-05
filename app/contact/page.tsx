@@ -8,8 +8,6 @@ const FIELDS = [
   { label: "件名*", name: "subject", type: "text" },
 ];
 
-export const dynamic = "force-dynamic";
-
 export default function Contact() {
   return (
     <>

@@ -13,46 +13,79 @@ const NOTE_CARD =
 const NOTE_N =
   "M12.1412 12.3592C15.7347 12.3592 20.654 12.1761 24.1864 12.272C28.9225 12.3941 30.7105 14.4613 30.7716 19.555C30.8327 22.442 30.7716 30.6931 30.7716 30.6931H25.643C25.643 23.4712 25.6692 22.2763 25.643 19.9998C25.5819 17.9937 25.015 17.043 23.4712 16.8598C21.8402 16.6767 17.2698 16.8337 17.2698 16.8337V30.7018H12.1412V12.3592Z";
 
-export default function SocialRow() {
+export default function SocialRow({ red }: { red?: boolean }) {
   return (
-    <div aria-hidden className="flex items-center justify-center gap-[65px]">
-      <svg
-        viewBox="0 0 57 40"
-        fill="none"
-        className="h-[40px] w-[57px] fill-current"
+    <div className="flex items-center justify-center gap-[65px]">
+      <a
+        href="https://twitter.com/ismsx"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Twitter"
       >
-        <path d={TWITTER} />
-      </svg>
-      <svg
-        viewBox="4 0 40 48"
-        fill="none"
-        className="h-[48px] w-[40px] fill-current"
+        <svg
+          viewBox="0 0 57 40"
+          fill="none"
+          className="h-[40px] w-[57px] fill-current"
+        >
+          <path d={TWITTER} />
+        </svg>
+      </a>
+      <a
+        href="https://www.instagram.com/ismsx_/"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Instagram"
       >
-        <path d={INSTAGRAM} />
-      </svg>
-      <svg
-        viewBox="4 0 40 48"
-        fill="none"
-        className="h-[48px] w-[40px] fill-current"
+        <svg
+          viewBox="4 0 40 48"
+          fill="none"
+          className="h-[48px] w-[40px] fill-current"
+        >
+          <path d={INSTAGRAM} />
+        </svg>
+      </a>
+      <a
+        href="https://www.youtube.com/ismsx"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="YouTube"
       >
-        <path d={YOUTUBE} />
-      </svg>
-      <svg viewBox="0 0 43 43" fill="none" className="h-[43px] w-[43px]">
+        <svg
+          viewBox="4 0 40 48"
+          fill="none"
+          className="h-[48px] w-[40px] fill-current"
+        >
+          <path d={YOUTUBE} />
+        </svg>
+      </a>
+      <svg
+        aria-hidden
+        viewBox="0 0 43 43"
+        fill="none"
+        className="h-[43px] w-[43px]"
+      >
         <path d={NOTE_CARD} className="fill-current" />
-        <path d={NOTE_N} className="fill-canvas" />
+        <path d={NOTE_N} className={red ? "fill-contact" : "fill-canvas"} />
         <path
           d={NOTE_CARD}
           strokeWidth={2}
           className="fill-none stroke-current"
         />
       </svg>
-      <img
-        src="/img/ae_red.png"
-        alt=""
-        width={36}
-        height={44}
-        className="w-[32px]"
-      />
+      <a
+        href="https://ismsx.booth.pm/"
+        target="_blank"
+        rel="noreferrer"
+        aria-label="BOOTH"
+      >
+        <img
+          src={red ? "/img/ae_beige.png" : "/img/ae_red.png"}
+          alt=""
+          width={36}
+          height={44}
+          className="w-[32px]"
+        />
+      </a>
     </div>
   );
 }

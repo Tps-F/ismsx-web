@@ -12,8 +12,6 @@ function formatDate(date: string | null) {
   return date ? date.replace("-", "/") : null;
 }
 
-export const dynamic = "force-dynamic";
-
 export default function About() {
   return (
     <>
@@ -22,7 +20,7 @@ export default function About() {
         <PageHeader title="about" current="about" accent="about" curve="about" />
         <div className="mx-auto w-column pb-[120px]">
           <img
-            src="/img/about/about_hd.png"
+            src="/img/about/about_hd.avif"
             alt="isshin"
             width={1920}
             height={1080}

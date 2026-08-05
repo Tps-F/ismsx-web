@@ -6,7 +6,8 @@ import { GRID_WIDTH, POPUP_WIDTH, type Work, displayDate } from "@/lib/works";
 
 const PLACEHOLDER_DESCRIPTION =
   "あああああああああああああああああああああああ\nあああああああああああああああああああああああ\nあああああああああああああああああああああああ\nあああああああああああああああああああああ";
-const PLACEHOLDER_CODE = "N0000A";
+const EAGER_TILES = 18;
+const PRIORITY_TILES = 3;
 
 function Popup({ work, onClose }: { work: Work; onClose: () => void }) {
   useEffect(() => {
@@ -43,9 +44,11 @@ function Popup({ work, onClose }: { work: Work; onClose: () => void }) {
         <div className="absolute top-[100px] right-[39px] flex h-[50px] w-[165px] items-center justify-center rounded-[7px] bg-works font-en text-badge leading-card text-canvas lg:right-[42px]">
           {displayDate(work.date)}
         </div>
-        <div className="absolute top-[168px] right-[42px] hidden h-[50px] w-[165px] items-center justify-center rounded-[7px] bg-about font-en text-badge leading-card text-canvas lg:flex">
-          {work.code ?? PLACEHOLDER_CODE}
-        </div>
+        {work.code && (
+          <div className="absolute top-[168px] right-[42px] hidden h-[50px] w-[165px] items-center justify-center rounded-[7px] bg-about font-en text-badge leading-card text-canvas lg:flex">
+            {work.code}
+          </div>
+        )}
         <div className="mx-[41px] mt-[12px] hidden h-px bg-black lg:block" />
         <div className="mx-[44px] mt-[60px] lg:mx-[41px] lg:mt-[47px]">
           {work.images.map((img) => (
@@ -82,7 +85,7 @@ export default function WorksGrid({
   return (
     <>
       <div className="mx-auto grid w-grid grid-cols-3">
-        {works.map((w) => (
+        {works.map((w, i) => (
           <button
             type="button"
             key={w.id}
@@ -101,6 +104,8 @@ export default function WorksGrid({
               alt={w.name}
               width={400}
               height={225}
+              loading={i < EAGER_TILES ? "eager" : "lazy"}
+              fetchPriority={i < PRIORITY_TILES ? "high" : undefined}
               decoding="async"
               className="h-full w-full object-cover"
             />

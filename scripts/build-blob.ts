@@ -10,14 +10,14 @@ const { values, positionals } = parseArgs({
   options: {
     out: { type: "string", default: "public/img/blob" },
     tmp: { type: "string", default: ".cache/blob" },
-    width: { type: "string", default: "1080" },
+    width: { type: "string", default: "540" },
     fps: { type: "string", default: "15" },
   },
 });
 
 if (!positionals.length) {
   console.error(
-    "usage: build-blob.ts <source.mov> [...]  (ProRes 4444 with alpha)",
+    "usage: build-blob.ts <source.mov | frames-dir> [...]  (ProRes 4444 with alpha / PNG 連番)",
   );
   process.exit(1);
 }
@@ -36,22 +36,36 @@ for (const src of positionals) {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
-  const frames = `${values.tmp}/${slug}`;
+  const frames = `${values.tmp}/${slug}-${width}`;
   rmSync(frames, { recursive: true, force: true });
   mkdirSync(frames, { recursive: true });
 
-  await run("ffmpeg", [
-    "-y",
-    "-v",
-    "error",
-    "-i",
-    src,
-    "-vf",
-    `scale=${width}:${width}`,
-    "-pix_fmt",
-    "rgba",
-    `${frames}/%04d.png`,
-  ]);
+  if (statSync(src).isDirectory()) {
+    for (const f of readdirSync(src)
+      .filter((n) => n.endsWith(".png"))
+      .sort()) {
+      await run("magick", [
+        `${src}/${f}`,
+        "-resize",
+        `${width}x${width}`,
+        `${frames}/${f}`,
+      ]);
+    }
+  } else {
+    await run("ffmpeg", [
+      "-y",
+      "-v",
+      "error",
+      "-i",
+      src,
+      "-vf",
+      `scale=${width}:${width}`,
+      "-pix_fmt",
+      "rgba",
+      `${frames}/%04d.png`,
+    ]);
+  }
+
   const pngs = readdirSync(frames)
     .filter((f) => f.endsWith(".png"))
     .sort()

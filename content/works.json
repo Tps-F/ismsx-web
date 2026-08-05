@@ -209,7 +209,7 @@
     "description": "自主制作作品。直線的なモーションと有機的なモーフィングの織りなす独特なリズムが特徴。ベタ塗りとグラデーションの垣根を超えたグラフィックの構築及び、これまでとは異なったモーション感覚を目指した。",
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2207A"
   },
   {
     "id": 24,
@@ -251,7 +251,7 @@
     "description": "自主制作作品。鮮やかで豪華な図形と大胆な緩急を有すモーションからなる従来的な作風とは異なった視点より、本質的な快感を表現した。",
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2202A"
   },
   {
     "id": 18,
@@ -307,11 +307,11 @@
     "description": "2019〜2021年に制作した自主制作・商業制作作品をまとめたリール。",
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "NR5-22"
   },
   {
     "id": 70,
-    "name": "motete!",
+    "name": "Motete!",
     "date": "2021-12-01",
     "url": "https://www.youtube.com/watch?v=wQcwGvpQfuA",
     "images": [
@@ -321,7 +321,7 @@
     "description": "自主制作作品。実写の手とフラットでありながら立体的な幾何学を融合させた実験的な制作。断続的な音楽による絶え間ない変化に合わせた奇妙なモーションを目指した。",
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2111A"
   },
   {
     "id": 83,
@@ -335,7 +335,7 @@
     "description": "大学の展示企画「ゼミ展2021」に際し制作した自主制作作品。Quiet(静寂)とUpset(動揺)を表現した幾何学図形が印象的に織りなす不可思議な世界となっている。美しくも不安感を煽るグラフィックと流れる大胆なモーションにより地に足の着かない感覚を抱かせる。",
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2107C"
   },
   {
     "id": 30,
@@ -377,7 +377,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2107B"
   },
   {
     "id": 51,
@@ -391,7 +391,7 @@
     "description": "自主制作作品。休む間のない緊迫した音楽をなぞった音と映像の高度なシンクロを目指している。\nフラットでありながら緻密な画が一瞬の変化を繰り返しながら短い物語を綴る。",
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2105A"
   },
   {
     "id": 21,
@@ -475,7 +475,7 @@
     "description": "2018〜2020年に制作した自主制作・部活動制作・商業制作作品をまとめたリール。",
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "NR4-21"
   },
   {
     "id": 29,
@@ -531,7 +531,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2010A"
   },
   {
     "id": 31,
@@ -559,7 +559,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2010C"
   },
   {
     "id": 45,
@@ -573,7 +573,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2010B"
   },
   {
     "id": 93,
@@ -587,7 +587,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2009A"
   },
   {
     "id": 28,
@@ -629,7 +629,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2007A"
   },
   {
     "id": 61,
@@ -643,7 +643,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2008A"
   },
   {
     "id": 69,
@@ -657,7 +657,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2006B"
   },
   {
     "id": 23,
@@ -685,7 +685,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2005B"
   },
   {
     "id": 60,
@@ -699,7 +699,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2006A"
   },
   {
     "id": 66,
@@ -713,7 +713,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2005A"
   },
   {
     "id": 58,
@@ -727,7 +727,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2003B"
   },
   {
     "id": 52,
@@ -741,7 +741,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2004A"
   },
   {
     "id": 37,
@@ -769,7 +769,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2003A"
   },
   {
     "id": 14,
@@ -797,7 +797,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2002A"
   },
   {
     "id": 43,
@@ -811,7 +811,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N2002B"
   },
   {
     "id": 86,
@@ -825,7 +825,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "NR3-20"
   },
   {
     "id": 35,
@@ -853,7 +853,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1912A"
   },
   {
     "id": 72,
@@ -867,7 +867,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1910A"
   },
   {
     "id": 96,
@@ -909,7 +909,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1907A"
   },
   {
     "id": 99,
@@ -937,7 +937,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1906A"
   },
   {
     "id": 91,
@@ -965,7 +965,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1905A"
   },
   {
     "id": 90,
@@ -979,7 +979,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1903A"
   },
   {
     "id": 75,
@@ -993,7 +993,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1902A"
   },
   {
     "id": 71,
@@ -1007,7 +1007,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1902B"
   },
   {
     "id": 85,
@@ -1021,7 +1021,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "NR2-19"
   },
   {
     "id": 73,
@@ -1035,7 +1035,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1810B"
   },
   {
     "id": 59,
@@ -1063,7 +1063,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1808A"
   },
   {
     "id": 100,
@@ -1077,7 +1077,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1805B"
   },
   {
     "id": 40,
@@ -1119,7 +1119,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "NR1-18"
   },
   {
     "id": 38,
@@ -1137,7 +1137,7 @@
   },
   {
     "id": 10,
-    "name": "2k+18",
+    "name": "2K+18",
     "date": "2018-01-01",
     "url": "https://youtu.be/zDsUr7ZvdAY",
     "images": [
@@ -1147,7 +1147,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1801A"
   },
   {
     "id": 63,
@@ -1161,7 +1161,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1711A"
   },
   {
     "id": 97,
@@ -1175,11 +1175,11 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1710B"
   },
   {
     "id": 57,
-    "name": "Hate MATH.",
+    "name": "Hate MATH",
     "date": "2017-06-01",
     "url": "https://www.youtube.com/watch?v=BahLxfBxAIc",
     "images": [
@@ -1189,7 +1189,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1706A"
   },
   {
     "id": 102,
@@ -1203,7 +1203,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1705B"
   },
   {
     "id": 39,
@@ -1217,7 +1217,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1705A"
   },
   {
     "id": 49,
@@ -1231,7 +1231,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1702A"
   },
   {
     "id": 46,
@@ -1245,7 +1245,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1704A"
   },
   {
     "id": 41,
@@ -1273,7 +1273,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1702B"
   },
   {
     "id": 67,
@@ -1287,11 +1287,11 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "N1610A"
   },
   {
     "id": 62,
-    "name": "Let's start.",
+    "name": "Let’s start.",
     "date": "2016-04-01",
     "url": "https://www.youtube.com/watch?v=wQPu_CEn2eA",
     "images": [
@@ -1301,11 +1301,11 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "U1603A"
   },
   {
     "id": 98,
-    "name": "The 3-D's last day. (非公開)",
+    "name": "The 3-D’s last day. (非公開)",
     "date": "2016-02-01",
     "url": null,
     "images": [
@@ -1315,11 +1315,11 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "U1505A"
   },
   {
     "id": 65,
-    "name": "Love the warz Real intention?",
+    "name": "Love the warz Real intention？",
     "date": "2015-07-01",
     "url": "https://www.youtube.com/watch?v=MVaOCesj1Zo",
     "images": [
@@ -1329,11 +1329,11 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "U1506A"
   },
   {
     "id": 8,
-    "name": "表裏一体 PV",
+    "name": "ゆず 「表裏一体」PV",
     "date": "2015-05-01",
     "url": "https://youtu.be/ZJ5aKldS3JQ?si=JT1dh1nFeZPHdKhs",
     "images": [
@@ -1343,7 +1343,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "U1505B"
   },
   {
     "id": 53,
@@ -1357,11 +1357,11 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "U1504A"
   },
   {
     "id": 55,
-    "name": "Graphics XC.o",
+    "name": "Graphic XC.o",
     "date": "2015-03-01",
     "url": "https://www.youtube.com/watch?v=uGs01nCUCtk",
     "images": [
@@ -1371,7 +1371,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "U1503C"
   },
   {
     "id": 54,
@@ -1385,7 +1385,7 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "U1503A"
   },
   {
     "id": 36,
@@ -1399,6 +1399,6 @@
     "description": null,
     "pin": false,
     "category": "personal",
-    "code": null
+    "code": "U1410A"
   }
 ]

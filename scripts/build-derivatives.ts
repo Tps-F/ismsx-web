@@ -22,8 +22,9 @@ const { values } = parseArgs({
 });
 
 const VARIANTS = [
-  { name: "thumb", width: 400, quality: 75 },
-  { name: "full", width: 1600, quality: 80 },
+  { name: "thumb", width: 400, quality: 85 },
+  { name: "grid", width: 800, quality: 85 },
+  { name: "full", width: 1600, quality: 85 },
 ];
 
 const paths = new Set<string>();

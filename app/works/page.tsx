@@ -3,8 +3,6 @@ import PageHeader from "@/components/page-header";
 import WorksSection from "@/components/works-section";
 import { works } from "@/lib/works";
 
-export const dynamic = "force-dynamic";
-
 export default function Works() {
   return (
     <>
