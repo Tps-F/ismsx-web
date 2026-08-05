@@ -30,7 +30,7 @@ export default function Nav({
               {active && (
                 <span
                   aria-hidden
-                  className={`absolute inset-x-0 top-[0.3125em] h-[0.75em] ${bar}`}
+                  className={`absolute inset-x-0 top-[0.40625em] h-[0.78125em] ${bar}`}
                 />
               )}
               <span
