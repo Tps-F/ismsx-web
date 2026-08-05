@@ -132,6 +132,10 @@ const CATEGORY_OVERRIDES: Record<string, "commercial" | "personal"> = {
   "「SPACE SHOWER TV Plus」 汎用パッケージ OP他モーション": "commercial",
   'リラックス動画アプリ "toremoro" プロモーション映像': "commercial",
   '動画マーケティングは次のステージへ "RICHKA"プロモーション映像': "commercial",
+  "AMIDC2nd PV (非公開)": "personal",
+  "AMIDC 2018": "personal",
+  "AEON X AMIDC": "personal",
+  "AMIDC 2017": "personal",
 };
 
 const works: Work[] = JSON.parse(readFileSync(values.works!, "utf8"));

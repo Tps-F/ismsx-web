@@ -21,13 +21,9 @@ export default function WorksSection({
   ]);
 
   const toggle = (key: Category) =>
-    setActive((prev) => {
-      if (!prev.includes(key)) return [...prev, key];
-      const next = prev.filter((k) => k !== key);
-      return next.length
-        ? next
-        : TABS.filter((t) => t.key !== key).map((t) => t.key);
-    });
+    setActive((prev) =>
+      prev.includes(key) ? prev.filter((k) => k !== key) : [...prev, key],
+    );
 
   return (
     <>
@@ -54,6 +50,25 @@ export default function WorksSection({
         </div>
       </div>
       <WorksGrid works={works} active={active} />
+      {active.length === 0 && <WorksEmpty />}
     </>
+  );
+}
+
+function WorksEmpty() {
+  return (
+    <div className="relative mx-auto h-[calc(100dvh-226px)] w-column">
+      <img
+        src="/img/blob/comp-2.webp"
+        alt=""
+        aria-hidden
+        width={1080}
+        height={1080}
+        className="pointer-events-none absolute top-[calc(50%-230px)] -right-[48px] w-[270px]"
+      />
+      <p className="absolute top-1/2 left-0 w-full -translate-y-1/2 text-center font-jp text-cardtitle leading-card text-works">
+        作品はないよ🐤
+      </p>
+    </div>
   );
 }
