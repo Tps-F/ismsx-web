@@ -15,25 +15,30 @@ function Popup({ work, onClose }: { work: Work; onClose: () => void }) {
       if (e.key === "Escape") onClose();
     };
     document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = prev;
+    };
   }, [onClose]);
 
   return (
-    <div className="fixed inset-0 z-40 overflow-y-auto bg-canvas/60">
+    <div className="fixed inset-0 z-40 flex items-center justify-center bg-canvas/60">
       <button
         type="button"
         aria-label="閉じる"
         onClick={onClose}
-        className="fixed inset-0 cursor-default"
+        className="absolute inset-0 cursor-default"
       />
-      <div className="relative mx-auto mt-[271px] mb-[80px] w-[824px] max-w-[calc(100vw-76px)] rounded-[44px] bg-white pb-[64px] lg:mt-[276px] lg:rounded-[15px]">
+      <div className="relative flex h-[1166px] max-h-[calc(100dvh-80px)] w-[824px] max-w-[calc(100vw-76px)] flex-col overflow-hidden rounded-[44px] bg-white pb-[64px] lg:rounded-[15px]">
         <button
           type="button"
           onClick={onClose}
           aria-label="閉じる"
-          className="absolute top-[13px] left-[16px] size-[60px] cursor-pointer rounded-full bg-[#FB7D7D] lg:hidden"
+          className="absolute top-[27px] left-[44px] size-[60px] cursor-pointer rounded-full bg-[#FB7D7D] lg:left-[41px]"
         />
-        <div className="px-[44px] pt-[94px] font-jp font-medium text-black lg:px-[41px]">
+        <div className="shrink-0 px-[44px] pt-[94px] font-jp font-medium text-black lg:px-[41px]">
           <h2 className="min-h-[50px] w-[490px] max-w-[calc(100%-190px)] text-cardtitle leading-card">
             {work.name}
           </h2>
@@ -49,8 +54,8 @@ function Popup({ work, onClose }: { work: Work; onClose: () => void }) {
             {work.code}
           </div>
         )}
-        <div className="mx-[41px] mt-[12px] hidden h-px bg-black lg:block" />
-        <div className="mx-[44px] mt-[60px] lg:mx-[41px] lg:mt-[47px]">
+        <div className="mx-[41px] mt-[12px] hidden h-px shrink-0 bg-black lg:block" />
+        <div className="mx-[44px] mt-[60px] min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-[44px] lg:mx-[41px] lg:mt-[47px] lg:rounded-[15px]">
           {work.images.map((img) => (
             <img
               key={img}
@@ -58,7 +63,7 @@ function Popup({ work, onClose }: { work: Work; onClose: () => void }) {
               srcSet={worksSrcSet(img, [741, 1120, 1482, 1600], 80)}
               sizes="741px"
               alt={work.name}
-              className="block aspect-video w-full rounded-[43px] object-cover lg:rounded-none"
+              className="block aspect-video w-full object-cover"
             />
           ))}
         </div>
