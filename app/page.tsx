@@ -40,7 +40,7 @@ export default function Home() {
         />
         <footer className="mt-auto text-center text-body">
           <SocialRow red={red} />
-          <p className="mt-[45px]">©Isshin</p>
+          <p className="mt-[45px]">©isshin</p>
         </footer>
       </main>
     </>
