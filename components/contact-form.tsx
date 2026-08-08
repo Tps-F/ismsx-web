@@ -18,7 +18,7 @@ export default function ContactForm() {
   return (
     <form
       action={action}
-      className="mt-[32px] rounded-[44px] bg-white px-[38px] py-[46px] lg:rounded-[15px]"
+      className="mt-[32px] rounded-[44px] bg-white px-[24px] py-[46px] column:px-[38px] lg:rounded-[15px]"
     >
       {FIELDS.map((f) => (
         <label key={f.name} className="mb-[24px] block">

@@ -15,7 +15,7 @@ const NOTE_N =
 
 export default function SocialRow({ red }: { red?: boolean }) {
   return (
-    <div className="flex items-center justify-center gap-[65px]">
+    <div className="flex items-center justify-center gap-[calc(65*var(--u))]">
       <a
         href="https://twitter.com/ismsx"
         target="_blank"
@@ -25,7 +25,7 @@ export default function SocialRow({ red }: { red?: boolean }) {
         <svg
           viewBox="0 0 57 40"
           fill="none"
-          className="h-[40px] w-[57px] fill-current"
+          className="h-[calc(40*var(--u))] w-[calc(57*var(--u))] fill-current"
         >
           <path d={TWITTER} />
         </svg>
@@ -39,7 +39,7 @@ export default function SocialRow({ red }: { red?: boolean }) {
         <svg
           viewBox="4 0 40 48"
           fill="none"
-          className="h-[48px] w-[40px] fill-current"
+          className="h-[calc(48*var(--u))] w-[calc(40*var(--u))] fill-current"
         >
           <path d={INSTAGRAM} />
         </svg>
@@ -53,7 +53,7 @@ export default function SocialRow({ red }: { red?: boolean }) {
         <svg
           viewBox="4 0 40 48"
           fill="none"
-          className="h-[48px] w-[40px] fill-current"
+          className="h-[calc(48*var(--u))] w-[calc(40*var(--u))] fill-current"
         >
           <path d={YOUTUBE} />
         </svg>
@@ -62,7 +62,7 @@ export default function SocialRow({ red }: { red?: boolean }) {
         aria-hidden
         viewBox="0 0 43 43"
         fill="none"
-        className="h-[43px] w-[43px]"
+        className="h-[calc(43*var(--u))] w-[calc(43*var(--u))]"
       >
         <path d={NOTE_CARD} className="fill-current" />
         <path d={NOTE_N} className={red ? "fill-contact" : "fill-canvas"} />
@@ -83,7 +83,7 @@ export default function SocialRow({ red }: { red?: boolean }) {
           alt=""
           width={36}
           height={44}
-          className="w-[32px]"
+          className="w-[calc(32*var(--u))]"
         />
       </a>
     </div>

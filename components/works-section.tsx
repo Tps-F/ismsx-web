@@ -27,9 +27,9 @@ export default function WorksSection({
 
   return (
     <>
-      <div className="relative">
+      <div className="relative mb-[calc(68px-68*var(--u))]">
         {children}
-        <div className="absolute top-[158px] left-1/2 flex -translate-x-[327.5px] gap-[6px] font-en text-tab">
+        <div className="absolute top-[calc(158*var(--u))] left-1/2 flex translate-x-[calc(-327.5*var(--u))] gap-[6px] font-en text-tab">
           {TABS.map((t) => {
             const on = active.includes(t.key);
             return (
@@ -57,14 +57,14 @@ export default function WorksSection({
 
 function WorksEmpty() {
   return (
-    <div className="relative mx-auto h-[calc(100dvh-226px)] w-column">
+    <div className="relative mx-auto h-[calc(100dvh-226*var(--u))] w-column max-w-[calc(100vw-40px)]">
       <img
         src="/img/blob/comp-2.webp"
         alt=""
         aria-hidden
         width={1080}
         height={1080}
-        className="pointer-events-none absolute top-[calc(50%-230px)] -right-[48px] w-[270px]"
+        className="pointer-events-none absolute top-[calc(50%-230*var(--u))] right-[calc(-48*var(--u))] w-[calc(270*var(--u))]"
       />
       <p className="absolute top-1/2 left-0 w-full -translate-y-1/2 text-center font-jp text-cardtitle leading-card text-works">
         作品はないよ🐤

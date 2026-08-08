@@ -16,7 +16,7 @@ export default function Home() {
       )}
       <Noise />
       <main
-        className={`relative mx-auto flex h-dvh w-column flex-col py-[46px] ${
+        className={`relative mx-auto flex h-dvh w-column max-w-[calc(100vw-40px)] flex-col py-[calc(46*var(--u))] ${
           red ? "text-cream" : "text-contact"
         }`}
       >
@@ -29,7 +29,7 @@ export default function Home() {
           aria-hidden
           width={1080}
           height={1080}
-          className="pointer-events-none absolute top-[220px] -right-[48px] w-[270px]"
+          className="pointer-events-none absolute top-[calc(220*var(--u))] right-[calc(-48*var(--u))] w-[calc(270*var(--u))]"
         />
         <img
           src={red ? "/img/logo_beige.gif" : "/img/logo_red.gif"}
@@ -40,7 +40,7 @@ export default function Home() {
         />
         <footer className="mt-auto text-center text-body">
           <SocialRow red={red} />
-          <p className="mt-[45px]">©isshin</p>
+          <p className="mt-[calc(45*var(--u))]">©isshin</p>
         </footer>
       </main>
     </>

@@ -30,8 +30,8 @@ export default function PageHeader({
   const accentClass = ACCENT_TEXT[accent];
   const d = headerCurve(curve, seed ?? newHeaderSeed());
   return (
-    <div className="relative mx-auto h-[226px] w-column">
-      <div className="absolute top-[46px] right-0">
+    <div className="relative mx-auto h-[calc(226*var(--u))] w-column max-w-[calc(100vw-40px)]">
+      <div className="absolute top-[calc(46*var(--u))] right-0">
         <Nav current={current} />
       </div>
       <svg
@@ -43,7 +43,7 @@ export default function PageHeader({
         <path d={d} stroke="currentColor" strokeWidth={3} />
       </svg>
       <h1
-        className={`absolute top-[99px] left-0 text-title leading-none ${accentClass}`}
+        className={`absolute top-[calc(99*var(--u))] left-0 text-title leading-none ${accentClass}`}
       >
         {title}
       </h1>

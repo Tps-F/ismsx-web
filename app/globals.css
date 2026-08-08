@@ -12,6 +12,9 @@
   --color-cream: #fce9d7;
   --color-nav-active: var(--color-canvas);
 
+  --breakpoint-xs: 480px;
+  --breakpoint-column: 695px;
+
   --spacing-column: 655px;
   --spacing-grid: 1196px;
 
@@ -20,9 +23,9 @@
   --font-jp: var(--font-mplus2), sans-serif;
   --font-en: "europa", sans-serif;
 
-  --text-title: 60px;
+  --text-title: calc(60 * var(--u));
   --text-badge: 40px;
-  --text-nav: 32px;
+  --text-nav: calc(32 * var(--u));
   --text-cardtitle: 25px;
   --text-lead: 18px;
   --text-body: 16px;
@@ -30,7 +33,7 @@
   --text-note: 15px;
   --text-credit: 14px;
 
-  --leading-nav: 50px;
+  --leading-nav: calc(50 * var(--u));
   --leading-card: 50px;
   --leading-prose: 30px;
 
@@ -39,8 +42,13 @@
   --tracking-credit: 0.7px;
 }
 
+:root {
+  --u: min(1px, (100vw - 40px) / 655);
+}
+
 html {
   background-color: var(--color-canvas);
+  overflow-x: clip;
 }
 
 body {

@@ -20,7 +20,7 @@ export default function About() {
       <Noise />
       <main>
         <PageHeader title="about" current="about" accent="about" curve="about" />
-        <div className="mx-auto w-column pb-[120px]">
+        <div className="mx-auto w-column max-w-[calc(100vw-40px)] pb-[120px]">
           <img
             src="/img/about/about_hd.avif"
             alt="isshin"
@@ -36,14 +36,14 @@ export default function About() {
             </p>
             <p className="mt-[30px]">
               小学生の頃から映像制作を始め、2018年より個人事業主。
-              <br />
+              <br className="max-column:hidden" />
               抽象図形を交えたモーショングラフィックス作品を主に制作。
-              <br />
+              <br className="max-column:hidden" />
               自主制作を軸に、TVCM演出なども手がける。
             </p>
             <p className="mt-[60px]">
               主な制作実績では、NHKスペシャル、日テレ、テレ朝番組などのオープニング、
-              <br />
+              <br className="max-column:hidden" />
               Twitter・富士フィルム・NTTドコモなどのプロモーション映像。
             </p>
             <p className="mt-[60px]">映像作家100人2021〜2026連続選出。</p>
@@ -54,7 +54,7 @@ export default function About() {
             </p>
             <p className="mt-[60px]">
               お仕事のご相談は ismsx.jp@gmail.com、
-              <br />
+              <br className="max-column:hidden" />
               またはContactまでお願いいたします。
             </p>
           </div>
