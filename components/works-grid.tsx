@@ -51,25 +51,25 @@ function Popup({ work, onClose }: { work: Work; onClose: () => void }) {
           </svg>
         </button>
         <div className="shrink-0 px-[24px] pt-[62px] font-jp font-medium text-black md:px-[44px] md:pt-[94px] lg:px-[41px]">
-          <div className="float-right ml-[16px] flex gap-[6px] md:absolute md:top-[100px] md:right-[39px] md:float-none md:ml-0 md:flex-col md:gap-[18px] lg:right-[42px]">
-            <div className="flex h-[28px] shrink-0 items-center justify-center rounded-[5px] bg-works px-[10px] font-en text-[19px] leading-none text-canvas md:h-[50px] md:w-[165px] md:rounded-[7px] md:px-0 md:text-badge md:leading-card">
+          <div className="float-right ml-[16px] flex gap-[6px] md:absolute md:top-[100px] md:right-[39px] md:float-none md:ml-0 md:flex-col md:gap-[10px] lg:right-[42px]">
+            <div className="flex h-[28px] shrink-0 items-center justify-center rounded-[5px] bg-works px-[10px] font-en text-[19px] leading-none text-canvas md:h-[36px] md:rounded-[7px] md:px-[14px] md:text-cardtitle">
               {displayDate(work.date)}
             </div>
             {work.code && (
-              <div className="flex h-[28px] shrink-0 items-center justify-center rounded-[5px] bg-about px-[10px] font-en text-[19px] leading-none text-canvas md:h-[50px] md:w-[165px] md:rounded-[7px] md:px-0 md:text-badge md:leading-card">
+              <div className="flex h-[28px] shrink-0 items-center justify-center rounded-[5px] bg-about px-[10px] font-en text-[19px] leading-none text-canvas md:h-[36px] md:rounded-[7px] md:px-[14px] md:text-cardtitle">
                 {work.code}
               </div>
             )}
           </div>
-          <h2 className="max-w-full text-[19px] leading-[28px] md:min-h-[50px] md:w-[490px] md:max-w-[calc(100%-190px)] md:text-cardtitle md:leading-card">
+          <h2 className="max-w-full text-[19px] leading-[28px] md:min-h-[50px] md:w-[490px] md:max-w-[calc(100%-150px)] md:text-cardtitle md:leading-card">
             {work.name}
           </h2>
-          <p className="mt-[8px] max-w-full whitespace-pre-line text-[13px] leading-[22px] md:mt-[7px] md:min-h-[152px] md:w-[490px] md:text-note md:leading-prose">
+          <p className="mt-[8px] max-w-full whitespace-pre-line text-[13px] leading-[22px] md:mt-[7px] md:w-[490px] md:text-note md:leading-prose">
             {work.description}
           </p>
         </div>
-        <div className="mx-[24px] mt-[12px] h-px shrink-0 bg-black md:mx-[44px] lg:mx-[41px]" />
-        <div className="mx-[24px] mt-[20px] min-h-0 flex-initial overflow-y-auto overscroll-none rounded-[44px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mx-[44px] md:mt-[60px] lg:mx-[41px] lg:mt-[47px] lg:rounded-[15px]">
+        <div className="mx-[24px] mt-[12px] h-px shrink-0 bg-black md:mx-[44px] md:mt-[28px] lg:mx-[41px]" />
+        <div className="mx-auto mt-[20px] w-[calc(100%-48px)] min-h-0 flex-initial overflow-y-auto overscroll-none rounded-[44px] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mt-[60px] md:w-[calc(100%-88px)] lg:mt-[47px] lg:w-[calc(100%-82px)] lg:rounded-[15px]">
           {work.images.map((img) => (
             <img
               key={img}
